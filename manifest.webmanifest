@@ -1,0 +1,25 @@
+{
+  "name": "沙石镇 NPC 攻略",
+  "short_name": "沙石镇攻略",
+  "description": "沙石镇时光 NPC 礼物、获取途径、配方和亲密收益离线速查。",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f7f3",
+  "theme_color": "#287978",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./assets/npc-icons/Logan.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/npc-icons/Logan.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
